@@ -7613,6 +7613,32 @@ entries:
   sonarr:
   - apiVersion: v2
     appVersion: version-4.0.17.2952
+    created: "2026-12-02T10:51:28.98669185Z"
+    dependencies:
+    - name: common
+      repository: https://rubxkube.github.io/common-charts
+      version: v0.6.4
+    description: Sonarr is a PVR for Usenet and BitTorrent users.
+    digest: a00371956428fa713dbc73b5dc827c7c5a7e1d9c17a45efe3845958d4dff2eeb
+    home: https://github.com/Sonarr/Sonarr
+    icon: https://raw.githubusercontent.com/RubxKube/charts/main/img/sonarr-logo.png
+    keywords:
+    - Sonarr
+    - Plex
+    - Series
+    kubeVersion: '>= 1.18'
+    maintainers:
+    - email: github@une-tasse-de.cafe
+      name: QJOLY
+    name: sonarr
+    sources:
+    - https://github.com/Sonarr/Sonarr
+    type: application
+    urls:
+    - https://github.com/RubxKube/charts/releases/download/sonarr-1.4.4/sonarr-1.4.4.tgz
+    version: 1.4.4
+  - apiVersion: v2
+    appVersion: version-4.0.17.2952
     created: "2026-07-20T07:23:47.806398318Z"
     dependencies:
     - name: common
@@ -10252,4 +10278,4 @@ entries:
     urls:
     - https://github.com/RubxKube/charts/releases/download/your-spotify-0.0.0/your-spotify-0.0.0.tgz
     version: 0.0.0
-generated: "2026-12-02T10:49:26.262436599Z"
+generated: "2026-12-02T10:51:28.988172208Z"
