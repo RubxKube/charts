@@ -6697,6 +6697,36 @@ entries:
   radarr:
   - apiVersion: v2
     appVersion: version-6.2.1.10461
+    created: "2026-12-02T10:11:51.364801739Z"
+    dependencies:
+    - name: common
+      repository: https://rubxkube.github.io/common-charts
+      version: v0.6.4
+    description: Radarr is a movie collection manager for Usenet and BitTorrent users.
+      It can monitor multiple RSS feeds for new movies and will interface with clients
+      and indexers to grab, sort, and rename them. It can also be configured to automatically
+      upgrade the quality of files already downloaded when a better quality format
+      becomes available.
+    digest: 0e6202fb66b2c990db01d997c68acea25d897524e94fcd2b001cf6c183c8228b
+    home: https://radarr.video/
+    icon: https://raw.githubusercontent.com/RubxKube/charts/main/img/radarr-logo.png
+    keywords:
+    - Radarr
+    - Movies
+    - Plex
+    kubeVersion: '>= 1.18'
+    maintainers:
+    - email: github@une-tasse-de.cafe
+      name: QJOLY
+    name: radarr
+    sources:
+    - https://github.com/Radarr/Radarr
+    type: application
+    urls:
+    - https://github.com/RubxKube/charts/releases/download/radarr-1.2.4/radarr-1.2.4.tgz
+    version: 1.2.4
+  - apiVersion: v2
+    appVersion: version-6.2.1.10461
     created: "2026-07-20T07:23:47.660905673Z"
     dependencies:
     - name: common
@@ -9971,4 +10001,4 @@ entries:
     urls:
     - https://github.com/RubxKube/charts/releases/download/your-spotify-0.0.0/your-spotify-0.0.0.tgz
     version: 0.0.0
-generated: "2026-12-02T09:53:42.864864239Z"
+generated: "2026-12-02T10:11:51.365186128Z"
