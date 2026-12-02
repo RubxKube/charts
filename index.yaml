@@ -9786,6 +9786,44 @@ entries:
   your-spotify:
   - apiVersion: v2
     appVersion: 1.19.0
+    created: "2026-12-02T10:45:17.36196905Z"
+    dependencies:
+    - alias: server
+      name: common
+      repository: https://rubxkube.github.io/common-charts
+      version: v0.6.4
+    - alias: web
+      name: common
+      repository: https://rubxkube.github.io/common-charts
+      version: v0.6.4
+    - condition: mongodb.enabled
+      name: mongodb
+      repository: https://charts.bitnami.com/bitnami
+      version: 20.0.24
+    description: YourSpotify is a self-hosted application that tracks what you listen
+      and offers you a dashboard to explore statistics about it! It's composed of
+      a web server which polls the Spotify API every now and then and a web application
+      on which you can explore your statistics.
+    digest: 6094f8be43fe4a6773108c25eab8574538f0366e5df7e43952e7eb62d5488996
+    home: https://github.com/Yooooomi/your_spotify
+    keywords:
+    - spotify
+    - music
+    - stats
+    kubeVersion: '>= 1.18'
+    maintainers:
+    - email: github@une-tasse-de.cafe
+      name: QJOLY
+    - name: Tyler Trafford
+    name: your-spotify
+    sources:
+    - https://github.com/Yooooomi/your_spotify
+    type: application
+    urls:
+    - https://github.com/RubxKube/charts/releases/download/your-spotify-1.0.2/your-spotify-1.0.2.tgz
+    version: 1.0.2
+  - apiVersion: v2
+    appVersion: 1.19.0
     created: "2026-08-23T13:07:27.614427881Z"
     dependencies:
     - alias: server
@@ -10164,4 +10202,4 @@ entries:
     urls:
     - https://github.com/RubxKube/charts/releases/download/your-spotify-0.0.0/your-spotify-0.0.0.tgz
     version: 0.0.0
-generated: "2026-12-02T10:43:13.532874367Z"
+generated: "2026-12-02T10:45:17.36229199Z"
