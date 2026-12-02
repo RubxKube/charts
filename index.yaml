@@ -8421,6 +8421,36 @@ entries:
           image: postgres:18-alpine
     apiVersion: v2
     appVersion: latest
+    created: "2026-12-02T09:53:42.864414299Z"
+    description: Tranquil PDS (AT Protocol Personal Data Server, Rust) with a bundled
+      PostgreSQL and optional OIDC SSO.
+    digest: 07be929b32505bcec0ca8917bd3499c621a55d272fe454509414005ab63c5e1e
+    home: https://tangled.org/tranquil.farm/tranquil-pds
+    keywords:
+    - atproto
+    - pds
+    - bluesky
+    - tranquil
+    kubeVersion: '>= 1.18'
+    maintainers:
+    - email: github@une-tasse-de.cafe
+      name: QJOLY
+    name: tranquil-pds
+    sources:
+    - https://tangled.org/tranquil.farm/tranquil-pds
+    type: application
+    urls:
+    - https://github.com/RubxKube/charts/releases/download/tranquil-pds-0.2.2/tranquil-pds-0.2.2.tgz
+    version: 0.2.2
+  - annotations:
+      artifacthub.io/images: |
+        - name: tranquil-pds
+          image: atcr.io/tranquil.farm/tranquil-pds:latest
+          whitelisted: true
+        - name: postgres
+          image: postgres:18-alpine
+    apiVersion: v2
+    appVersion: latest
     created: "2026-10-26T18:43:39.247315087Z"
     description: Tranquil PDS (AT Protocol Personal Data Server, Rust) with a bundled
       PostgreSQL and optional OIDC SSO.
@@ -9941,4 +9971,4 @@ entries:
     urls:
     - https://github.com/RubxKube/charts/releases/download/your-spotify-0.0.0/your-spotify-0.0.0.tgz
     version: 0.0.0
-generated: "2026-10-26T18:43:39.247830906Z"
+generated: "2026-12-02T09:53:42.864864239Z"
