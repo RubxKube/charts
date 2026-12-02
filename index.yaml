@@ -3,6 +3,31 @@ entries:
   audiobookshelf:
   - apiVersion: v2
     appVersion: v2.29.0
+    created: "2026-12-02T10:49:26.261908722Z"
+    dependencies:
+    - name: common
+      repository: https://rubxkube.github.io/common-charts
+      version: v0.6.4
+    description: Self-hosted audiobook and podcast server.
+    digest: 9f00ab6e9529acc2fe0a5f14c683a8498bd0e25ac351547490077849305a32f5
+    home: https://github.com/advplyr/audiobookshelf
+    keywords:
+    - Audiobookshelf
+    - Audiobooks
+    - Podcasts
+    kubeVersion: '>= 1.18'
+    maintainers:
+    - email: github@une-tasse-de.cafe
+      name: QJOLY
+    name: audiobookshelf
+    sources:
+    - https://github.com/advplyr/audiobookshelf
+    type: application
+    urls:
+    - https://github.com/RubxKube/charts/releases/download/audiobookshelf-0.1.5/audiobookshelf-0.1.5.tgz
+    version: 0.1.5
+  - apiVersion: v2
+    appVersion: v2.29.0
     created: "2026-07-28T07:25:55.092900013Z"
     dependencies:
     - name: common
@@ -10227,4 +10252,4 @@ entries:
     urls:
     - https://github.com/RubxKube/charts/releases/download/your-spotify-0.0.0/your-spotify-0.0.0.tgz
     version: 0.0.0
-generated: "2026-12-02T10:47:21.67283069Z"
+generated: "2026-12-02T10:49:26.262436599Z"
