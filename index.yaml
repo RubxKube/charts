@@ -7289,6 +7289,39 @@ entries:
   searxng:
   - apiVersion: v2
     appVersion: 2026.7.28
+    created: "2026-12-02T10:21:45.901759542Z"
+    dependencies:
+    - name: common
+      repository: https://rubxkube.github.io/common-charts
+      version: v0.6.4
+    - condition: valkey.enabled
+      name: valkey
+      repository: https://valkey.io/valkey-helm
+      version: 1.1.0
+    description: A free internet metasearch engine which aggregates results from various
+      search services
+    digest: b5c14c3eff6cc36997a5c632a5a3c286459e1997216a4c983e701dc0835d3d6c
+    home: https://searxng.org/
+    icon: https://raw.githubusercontent.com/RubxKube/charts/main/img/searxng-logo.png
+    keywords:
+    - searxng
+    - search
+    - metasearch
+    - privacy
+    kubeVersion: '>= 1.18'
+    maintainers:
+    - email: github@une-tasse-de.cafe
+      name: QJOLY
+      url: https://une-tasse-de.cafe
+    name: searxng
+    sources:
+    - https://github.com/searxng/searxng
+    type: application
+    urls:
+    - https://github.com/RubxKube/charts/releases/download/searxng-1.0.0/searxng-1.0.0.tgz
+    version: 1.0.0
+  - apiVersion: v2
+    appVersion: 2026.7.28
     created: "2026-08-23T13:07:25.748174662Z"
     dependencies:
     - name: common
@@ -10001,4 +10034,4 @@ entries:
     urls:
     - https://github.com/RubxKube/charts/releases/download/your-spotify-0.0.0/your-spotify-0.0.0.tgz
     version: 0.0.0
-generated: "2026-12-02T10:11:51.365186128Z"
+generated: "2026-12-02T10:21:45.902188705Z"
