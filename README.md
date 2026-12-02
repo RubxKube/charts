@@ -41,7 +41,7 @@ helm repo add rubxkube https://rubxkube.github.io/charts/ # Add the repo to your
 | smokeping | SmokePing is a latency logging and graphing and alerting system | 1.2.1 | 2.8.2 |
 | jackett | Jackett works as a proxy server: it translates queries from apps into tracker-site-specific http queries. | 1.4.1 | 0.24.2066 |
 | memo | Memo (A privacy-first, lightweight note-taking service) | 1.2.1 | 0.24 |
-| searxng | A free internet metasearch engine which aggregates results from various search services | 0.1.0 | 2026.7.28 |
+| searxng | A free internet metasearch engine which aggregates results from various search services | 1.0.0 | 2026.7.28 |
 | vaultwarden | Vaultwarden is an easy-to-use self-hosted password manager. | 1.2 | 1.35.7 |
 | joplin | Joplin is an open source note-taking app. Capture your thoughts and securely access them from any device. | 1.3.1 | 3.0-beta |
 | jellyfin | Jellyfin is a Free Software Media System that puts you in control of managing and streaming your media | 1.3.1 | 10.10.6 |
