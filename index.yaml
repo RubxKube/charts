@@ -8692,6 +8692,32 @@ entries:
   suwayomi:
   - apiVersion: v2
     appVersion: v2.3.2243
+    created: "2026-12-02T11:07:18.666648549Z"
+    dependencies:
+    - name: common
+      repository: https://rubxkube.github.io/common-charts
+      version: v0.6.4
+    description: Suwayomi is a free and open source manga reader server that runs
+      extensions built for Mihon (Tachiyomi).
+    digest: 1d35adf24393ffe5a0a8ba0e684a9c43e55fd3b0c4fce9582b1e78d49c5aa201
+    home: https://github.com/Suwayomi/Suwayomi-Server
+    icon: https://raw.githubusercontent.com/RubxKube/charts/main/img/suwayomi-logo.png
+    keywords:
+    - manga
+    - manga-reader
+    - self-hosted
+    - tachiyomi
+    kubeVersion: '>= 1.18'
+    name: suwayomi
+    sources:
+    - https://github.com/Suwayomi/Suwayomi-Server
+    - https://github.com/Suwayomi/Suwayomi-Server-docker
+    type: application
+    urls:
+    - https://github.com/RubxKube/charts/releases/download/suwayomi-0.1.3/suwayomi-0.1.3.tgz
+    version: 0.1.3
+  - apiVersion: v2
+    appVersion: v2.3.2243
     created: "2026-08-14T08:02:22.907937346Z"
     dependencies:
     - name: common
@@ -10439,4 +10465,4 @@ entries:
     urls:
     - https://github.com/RubxKube/charts/releases/download/your-spotify-0.0.0/your-spotify-0.0.0.tgz
     version: 0.0.0
-generated: "2026-12-02T11:05:27.441637363Z"
+generated: "2026-12-02T11:07:18.667082927Z"
