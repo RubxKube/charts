@@ -1227,6 +1227,31 @@ entries:
   gitea:
   - apiVersion: v2
     appVersion: 1.23.1
+    created: "2026-12-02T10:47:21.672039733Z"
+    dependencies:
+    - name: common
+      repository: https://rubxkube.github.io/common-charts
+      version: v0.6.4
+    description: Gitea (Git with a cup of tea)
+    digest: 07bc83599a6078fb9aebe3d768830ffac7f04509ca720f8c6eeaf9cf5c53b847
+    home: https://gitea.com
+    icon: https://raw.githubusercontent.com/RubxKube/charts/main/img/gitea-logo.png
+    keywords:
+    - gitea
+    - git
+    kubeVersion: '>= 1.18'
+    maintainers:
+    - email: github@une-tasse-de.cafe
+      name: QJOLY
+    name: gitea
+    sources:
+    - https://github.com/go-gitea/gitea
+    type: application
+    urls:
+    - https://github.com/RubxKube/charts/releases/download/gitea-1.2.5/gitea-1.2.5.tgz
+    version: 1.2.5
+  - apiVersion: v2
+    appVersion: 1.23.1
     created: "2026-07-28T07:26:06.108068402Z"
     dependencies:
     - name: common
@@ -10202,4 +10227,4 @@ entries:
     urls:
     - https://github.com/RubxKube/charts/releases/download/your-spotify-0.0.0/your-spotify-0.0.0.tgz
     version: 0.0.0
-generated: "2026-12-02T10:45:17.36229199Z"
+generated: "2026-12-02T10:47:21.67283069Z"
