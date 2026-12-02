@@ -6162,6 +6162,30 @@ entries:
   memo:
   - apiVersion: v2
     appVersion: "0.24"
+    created: "2026-12-02T10:29:42.600222301Z"
+    dependencies:
+    - name: common
+      repository: https://rubxkube.github.io/common-charts
+      version: v0.6.4
+    description: Memo (A privacy-first, lightweight note-taking service)
+    digest: 4382c4a8c763649f44592abf54ea0cfa4ec6bcdc9b0eef2c72962ccdfb452d7d
+    home: https://usememos.com/
+    icon: https://raw.githubusercontent.com/RubxKube/charts/main/img/memo-logo.png
+    keywords:
+    - memo
+    maintainers:
+    - email: github@une-tasse-de.cafe
+      name: QJOLY
+      url: https://une-tasse-de.cafe
+    name: memo
+    sources:
+    - https://github.com/usememos/memos
+    type: application
+    urls:
+    - https://github.com/RubxKube/charts/releases/download/memo-1.2.3/memo-1.2.3.tgz
+    version: 1.2.3
+  - apiVersion: v2
+    appVersion: "0.24"
     created: "2026-08-23T13:07:24.330280632Z"
     dependencies:
     - name: common
@@ -10034,4 +10058,4 @@ entries:
     urls:
     - https://github.com/RubxKube/charts/releases/download/your-spotify-0.0.0/your-spotify-0.0.0.tgz
     version: 0.0.0
-generated: "2026-12-02T10:21:45.902188705Z"
+generated: "2026-12-02T10:29:42.600656727Z"
