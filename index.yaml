@@ -8061,6 +8061,36 @@ entries:
   stirling-pdf:
   - apiVersion: v2
     appVersion: 2.9.2
+    created: "2026-12-02T10:37:21.368034655Z"
+    dependencies:
+    - name: common
+      repository: https://rubxkube.github.io/common-charts
+      version: v0.6.4
+    description: Stirling-PDF is a robust, locally hosted web-based PDF manipulation
+      tool using Docker. It enables you to carry out various operations on PDF files,
+      including splitting, merging, converting, reorganizing, adding images, rotating,
+      compressing, and more
+    digest: 7c74d83efcac087da6c3bc41832b2c1256452253ac18a9a67d5e28e90d6b1dc8
+    home: https://www.stirlingpdf.com/
+    keywords:
+    - pdf
+    - manipulation
+    - tools
+    - editor
+    kubeVersion: '>= 1.18'
+    maintainers:
+    - email: github@une-tasse-de.cafe
+      name: QJOLY
+      url: https://une-tasse-de.cafe
+    name: stirling-pdf
+    sources:
+    - https://github.com/Stirling-Tools/Stirling-PDF
+    type: application
+    urls:
+    - https://github.com/RubxKube/charts/releases/download/stirling-pdf-0.1.5/stirling-pdf-0.1.5.tgz
+    version: 0.1.5
+  - apiVersion: v2
+    appVersion: 2.9.2
     created: "2026-10-16T08:34:31.610297943Z"
     dependencies:
     - name: common
@@ -10058,4 +10088,4 @@ entries:
     urls:
     - https://github.com/RubxKube/charts/releases/download/your-spotify-0.0.0/your-spotify-0.0.0.tgz
     version: 0.0.0
-generated: "2026-12-02T10:29:42.600656727Z"
+generated: "2026-12-02T10:37:21.368340531Z"
