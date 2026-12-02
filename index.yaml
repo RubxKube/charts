@@ -8904,6 +8904,28 @@ entries:
   trmnl-server:
   - apiVersion: v2
     appVersion: unstable
+    created: "2026-12-02T11:09:14.574063971Z"
+    description: Self-hosted server for TRMNL e-ink displays, installed from source
+      since upstream publishes no image.
+    digest: 25c8b24ba63878be5472d2d92fcc6bd10b19a7a35d0ae693f324ef298cc9778d
+    home: https://github.com/ohAnd/trmnlServer
+    keywords:
+    - trmnl
+    - eink
+    - dashboard
+    kubeVersion: '>= 1.18'
+    maintainers:
+    - email: github@une-tasse-de.cafe
+      name: QJOLY
+    name: trmnl-server
+    sources:
+    - https://github.com/ohAnd/trmnlServer
+    type: application
+    urls:
+    - https://github.com/RubxKube/charts/releases/download/trmnl-server-0.1.2/trmnl-server-0.1.2.tgz
+    version: 0.1.2
+  - apiVersion: v2
+    appVersion: unstable
     created: "2026-12-02T10:39:13.077391978Z"
     description: Self-hosted server for TRMNL e-ink displays, installed from source
       since upstream publishes no image.
@@ -10465,4 +10487,4 @@ entries:
     urls:
     - https://github.com/RubxKube/charts/releases/download/your-spotify-0.0.0/your-spotify-0.0.0.tgz
     version: 0.0.0
-generated: "2026-12-02T11:07:18.667082927Z"
+generated: "2026-12-02T11:09:14.574857376Z"
