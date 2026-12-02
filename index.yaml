@@ -3798,6 +3798,35 @@ entries:
   joplin:
   - apiVersion: v2
     appVersion: 3.0-beta
+    created: "2026-12-02T11:11:12.492292236Z"
+    dependencies:
+    - name: common
+      repository: https://rubxkube.github.io/common-charts
+      version: v0.6.4
+    - condition: postgresql.enabled
+      name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: 18.12.31
+    description: Joplin is an open source note-taking app. Capture your thoughts and
+      securely access them from any device.
+    digest: 518333226daf30681824f3887428d6414e0330571342875d1e92dfc674d76f0a
+    home: https://joplinapp.org/
+    icon: https://raw.githubusercontent.com/RubxKube/charts/main/img/joplin-logo.png
+    keywords:
+    - joplin
+    maintainers:
+    - email: github@une-tasse-de.cafe
+      name: QJOLY
+      url: https://une-tasse-de.cafe
+    name: joplin
+    sources:
+    - https://github.com/laurent22/joplin
+    - https://github.com/QJoly/helm-charts
+    urls:
+    - https://github.com/RubxKube/charts/releases/download/joplin-2.0.0/joplin-2.0.0.tgz
+    version: 2.0.0
+  - apiVersion: v2
+    appVersion: 3.0-beta
     created: "2026-08-23T13:07:23.465839137Z"
     dependencies:
     - name: common
@@ -10487,4 +10516,4 @@ entries:
     urls:
     - https://github.com/RubxKube/charts/releases/download/your-spotify-0.0.0/your-spotify-0.0.0.tgz
     version: 0.0.0
-generated: "2026-12-02T11:09:14.574857376Z"
+generated: "2026-12-02T11:11:12.492682366Z"
