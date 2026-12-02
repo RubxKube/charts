@@ -8890,6 +8890,32 @@ entries:
   uptime-kuma:
   - apiVersion: v2
     appVersion: 2.2.1
+    created: "2026-12-02T11:02:30.714515429Z"
+    dependencies:
+    - name: common
+      repository: https://rubxkube.github.io/common-charts
+      version: v0.6.4
+    description: Uptime Kuma is an easy-to-use self-hosted monitoring tool.
+    digest: a24a2998cb1fc824a9d5d33c844ef01f4b6a1007a0a6d1820c977a299ee09d14
+    home: https://github.com/louislam/uptime-kuma
+    icon: https://raw.githubusercontent.com/RubxKube/charts/main/img/uptime-kuma-logo.png
+    keywords:
+    - monitoring
+    - uptime
+    - kuma
+    kubeVersion: '>= 1.18'
+    maintainers:
+    - email: github@une-tasse-de.cafe
+      name: QJOLY
+    name: uptime-kuma
+    sources:
+    - https://github.com/louislam/uptime-kuma
+    type: application
+    urls:
+    - https://github.com/RubxKube/charts/releases/download/uptime-kuma-1.2.2/uptime-kuma-1.2.2.tgz
+    version: 1.2.2
+  - apiVersion: v2
+    appVersion: 2.2.1
     created: "2026-07-20T08:37:43.239112652Z"
     dependencies:
     - name: common
@@ -10380,4 +10406,4 @@ entries:
     urls:
     - https://github.com/RubxKube/charts/releases/download/your-spotify-0.0.0/your-spotify-0.0.0.tgz
     version: 0.0.0
-generated: "2026-12-02T10:59:13.451963162Z"
+generated: "2026-12-02T11:02:30.715544166Z"
