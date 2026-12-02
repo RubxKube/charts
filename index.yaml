@@ -8006,6 +8006,33 @@ entries:
   spindle:
   - apiVersion: v2
     appVersion: v1.16.1-alpha
+    created: "2026-12-02T10:43:13.532389565Z"
+    dependencies:
+    - name: common
+      repository: https://rubxkube.github.io/common-charts
+      version: v0.6.4
+    description: Spindle is the self-hosted CI runner of Tangled, the git platform
+      built on ATProto.
+    digest: 6415a51511bf89e26372ce83d47a374ca1628544cf6e54210533e448a967e3b5
+    home: https://docs.tangled.org/spindles
+    keywords:
+    - spindle
+    - tangled
+    - ci
+    - atproto
+    kubeVersion: '>= 1.18'
+    maintainers:
+    - email: github@une-tasse-de.cafe
+      name: QJOLY
+    name: spindle
+    sources:
+    - https://tangled.org/tangled.org/core
+    type: application
+    urls:
+    - https://github.com/RubxKube/charts/releases/download/spindle-0.1.3/spindle-0.1.3.tgz
+    version: 0.1.3
+  - apiVersion: v2
+    appVersion: v1.16.1-alpha
     created: "2026-09-16T08:21:51.933860843Z"
     dependencies:
     - name: common
@@ -10137,4 +10164,4 @@ entries:
     urls:
     - https://github.com/RubxKube/charts/releases/download/your-spotify-0.0.0/your-spotify-0.0.0.tgz
     version: 0.0.0
-generated: "2026-12-02T10:41:10.000469453Z"
+generated: "2026-12-02T10:43:13.532874367Z"
