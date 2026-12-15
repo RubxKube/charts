@@ -20,6 +20,12 @@
       "matchManagers": ["helmv3"],
       "bumpVersion": "patch",
       "matchUpdateTypes": ["patch"]
+    },
+    {
+      "description": "A major Postgres bump breaks every existing volume: the image refuses to start on a data directory from another major without pg_upgrade.",
+      "matchDepNames": ["postgres"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
     }
   ]
 }
