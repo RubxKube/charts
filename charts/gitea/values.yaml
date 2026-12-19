@@ -23,7 +23,7 @@ common:
       isPrivate: false
       secretName: null
     repository: gitea/gitea
-    tag: '28.4.0'
+    tag: '28.5.0'
     pullPolicy: Always
 
   # ingress
