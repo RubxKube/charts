@@ -48,7 +48,7 @@ common:
       isPrivate: false
       secretName: null
     repository: joplin/server
-    tag: 3.7.6
+    tag: 3.8.1
     pullPolicy: Always
 
   # ingress
